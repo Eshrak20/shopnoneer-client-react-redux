@@ -1,0 +1,116 @@
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: linear-gradient(145deg, #4a6d72, #303c3d); /* Deep teal and dark gray */
+  border-radius: 1.25rem;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2), 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.project-card .icon-bg {
+  background: linear-gradient(135deg, #2b8e84, #314f51); /* Rich teal gradient */
+  padding: 1.25rem;
+  border-radius: 50%;
+}
+
+.project-card h2 {
+  color: #e5e5e5; /* Soft white for the heading */
+  font-size: 1.875rem; /* Larger heading for emphasis */
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.project-card span {
+  color: #6c757d; /* Subtle gray color */
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.project-card:hover h2 {
+  color: #f9fafb; /* Light white on hover for better contrast */
+}
+
+.project-card .icon-bg svg {
+  fill: #fff; /* White icon color */
+}
+
+/* Grid styling */
+.grid {
+  padding: 2rem;
+  gap: 1.5rem;
+}
+
+/* Section Title */
+h2.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+p.section-subtitle {
+  font-size: 1.25rem;
+  color: #4a5568;
+}
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: linear-gradient(145deg, #4a6d72, #303c3d); /* Deep teal and dark gray */
+  border-radius: 1.25rem;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2), 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.project-card .icon-bg {
+  background: linear-gradient(135deg, #2b8e84, #314f51); /* Rich teal gradient */
+  padding: 1.25rem;
+  border-radius: 50%;
+}
+
+.project-card h2 {
+  color: #e5e5e5; /* Soft white for the heading */
+  font-size: 1.875rem; /* Larger heading for emphasis */
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.project-card span {
+  color: #6c757d; /* Subtle gray color */
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.project-card:hover h2 {
+  color: #f9fafb; /* Light white on hover for better contrast */
+}
+
+.project-card .icon-bg svg {
+  fill: #fff; /* White icon color */
+}
+
+/* Grid styling */
+.grid {
+  padding: 2rem;
+  gap: 1.5rem;
+}
+
+/* Section Title */
+h2.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+p.section-subtitle {
+  font-size: 1.25rem;
+  color: #4a5568;
+}
